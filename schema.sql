@@ -16,11 +16,11 @@ CREATE TABLE messages (
 
 -- Fictional accounts and posts for the campus board.
 INSERT INTO users (username, password, age) VALUES
-    ('quail', 'acorn', 19),
-    ('wren', 'thistle', 21),
-    ('finch', 'poppy', 18);
+    ('David', 'soccer', 19),
+    ('Jack', 'basketball', 21),
+    ('Ashley', 'volleyball', 18);
 
 INSERT INTO messages (sender_id, message, created_at) VALUES
-    (2, 'Anyone going to tea at the Ath?', '2026-11-23 12:10:00'),
+    (2, 'Anyone going to the game?', '2026-11-23 12:10:00'),
     (1, 'See you there!', '2026-11-23 12:25:00'),
-    (2, 'Meet by the Social Stairs at three.', '2026-11-23 13:05:00');
+    (2, 'Meet by Robert''s Pavilion at three.', '2026-11-23 13:05:00');
