@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}My community{% endblock %}</title>
+  <link rel="stylesheet" href="{{ url_for('static', path='style.css') }}">
+</head>
+<body>
+  <h1>My community</h1>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/login">Log in</a>
+    <a href="/logout">Log out</a>
+    <a href="/create_message">New message</a>
+    <a href="/create_user">Create account</a>
+  </nav>
+  {% block content %}{% endblock %}
+</body>
+</html>
